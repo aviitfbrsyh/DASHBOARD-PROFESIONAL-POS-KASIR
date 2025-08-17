@@ -1,0 +1,102 @@
+{
+  "users": [
+    {
+      "id": "3afad364-bb24-45c9-9cae-b8296db22975",
+      "email": "arif.wismadi@gmail.com",
+      "nama": "Arif Wismadi",
+      "password": "arif2024",
+      "toko_id": "849ced3e-faa4-43fd-8d9f-a35286f3b7d6",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "3e07262a-f349-4a35-bd81-0fa581a79633",
+      "email": "adityaalfiansyah803@gmail.com",
+      "nama": "Aditya Alfiansyah",
+      "password": "aditya2024",
+      "toko_id": "27f43c61-b492-40e3-8201-e607914f9f81",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "46bafbc8-0a43-4284-946d-c6b9c56c39fa",
+      "email": "daf.rai2004@gmail.com",
+      "nama": "Test USer",
+      "password": "testuser2024",
+      "toko_id": "64cf163b-a37d-431c-977c-fa3b6db6c2d2",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "57776d99-de51-420f-8adb-888628301f65",
+      "email": "buatfilmdeffe@gmail.com",
+      "nama": "mantap",
+      "password": "mantap2024",
+      "toko_id": "d4cf0dcf-66fb-468d-8039-c984207caf75",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "5bcc7944-7d9d-4c3a-894c-b49b5f8cff45",
+      "email": "syarifapp@gmail.com",
+      "nama": "John Doe",
+      "password": "johndoe2024",
+      "toko_id": "dd1f90ed-c7d7-48c2-8457-8e84d4eb6468",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "6d7acb81-e3e0-4d6d-982a-e0c57624b8f3",
+      "email": "d.raihan2004@gmail.com",
+      "nama": "Daffa",
+      "password": "daffa2024",
+      "toko_id": "7450ec8e-42a1-4cc6-89f5-38be5e6da7dd",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "811c697d-571b-408c-bcf4-37bb2ae09037",
+      "email": "baguapanuntun@gmail.com",
+      "nama": "Bagus Panuntun",
+      "password": "bagus2024",
+      "toko_id": "0005b6f6-062c-4789-8240-f96a570815c9",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "8c8f6baf-d9de-4f14-a350-226edfdbb7299",
+      "email": "jogjagtour@gmail.com",
+      "nama": "Syarif",
+      "password": "syarif2024",
+      "toko_id": "4ad17318-4ee4-4f7c-ad3f-f6a571c7a0da",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    },
+    {
+      "id": "ae2a8c2f-8dfd-409a-a2ac-1598c064943d",
+      "email": "daffaraihan2004.work@gmail.com",
+      "nama": "testing",
+      "password": "testing2024",
+      "toko_id": "2af5e946-d8de-4d25-9906-1764afb5b6de",
+      "role": "Owner",
+      "permissions": ["read", "write"],
+      "last_login": null
+    }
+  ],
+  "settings": {
+    "session_timeout": 3600,
+    "max_login_attempts": 3,
+    "password_min_length": 8,
+    "login_method": "email_password",
+    "created_at": "2025-01-13T13:34:00+07:00",
+    "last_updated": "2025-01-13T13:34:00+07:00"
+  }
+}
